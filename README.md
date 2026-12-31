@@ -128,7 +128,7 @@ Tools:        Git · MATLAB/Simulink · Android Studio
 
 <br/>
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=praveen4398&theme=redical&hide_border=true&bg_color=0d0d0d&color=cc0000&line=cc0000&point=ffffff)](https://github.com/praveen4398)
+<!-- [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=praveen4398&theme=redical&hide_border=true&bg_color=0d0d0d&color=cc0000&line=cc0000&point=ffffff)](https://github.com/praveen4398) -->
 
 </div>
 
