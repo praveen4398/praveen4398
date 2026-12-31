@@ -132,7 +132,7 @@ Tools:        Git · MATLAB/Simulink · Android Studio
 
 </div>
 
-</div>
+<!-- </div>
 
 🏆 GitHub Trophies
 
@@ -140,7 +140,7 @@ Tools:        Git · MATLAB/Simulink · Android Studio
 
 ![](https://github-profile-trophy.vercel.app/?username=praveen4398&theme=algolia&no-frame=true&row=1&column=6)
 
-</div>
+</div> -->
 
 ---
 
