@@ -1,171 +1,138 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:cc0000,100:0a0a0a&height=200&section=header&text=PRAVEEN%20SIMHADRI&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=45&descSize=16&descAlignY=68&descColor=cc0000" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img alt="Praveen Chowdary Simhadri — Backend Applications, APIs, and AI Projects" src="./assets/banner-dark.svg" width="100%" />
+  </picture>
 </div>
+
+<br />
 
 <div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2000&pause=800&color=CC0000&center=true&vCenter=true&width=600&lines=%F0%9F%95%B7%EF%B8%8F+AI+%2F+ML+%7C+Backend+Dev+%7C+Problem+Solver;%F0%9F%95%B7%EF%B8%8F+CSE+%40+BML+Munjal+University+%7C+2023-2027;%F0%9F%95%B7%EF%B8%8F+Fine-tuning+LLMs+%7C+Building+FastAPIs;%F0%9F%95%B7%EF%B8%8F+With+great+code+comes+great+project.)](https://github.com/praveen4398)
-
+  <a href="https://praveen4398.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-praveen4398.github.io-E89B4C?style=flat-square&labelColor=211B18" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/praveen-chowdary-simhadri-2005b4293/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-F3EBE2?style=flat-square&labelColor=211B18" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/WeZwNuGTwW/">
+    <img src="https://img.shields.io/badge/LeetCode-WeZwNuGTwW-F3EBE2?style=flat-square&labelColor=211B18" alt="LeetCode" />
+  </a>
+  <a href="https://codeforces.com/profile/praveen169">
+    <img src="https://img.shields.io/badge/Codeforces-praveen169-F3EBE2?style=flat-square&labelColor=211B18" alt="Codeforces" />
+  </a>
+  <a href="https://huggingface.co/Praveen6090">
+    <img src="https://img.shields.io/badge/HuggingFace-Praveen6090-F3EBE2?style=flat-square&labelColor=211B18" alt="HuggingFace" />
+  </a>
+  <a href="mailto:praveenchowdary.simhadri.23cse@bmu.edu.in">
+    <img src="https://img.shields.io/badge/Email-Contact-F3EBE2?style=flat-square&labelColor=211B18" alt="Email" />
+  </a>
 </div>
 
 ---
 
-## 🕷️ About Me
+### About
 
-CSE student swinging through the intersection of **AI and backend engineering**. I build GenAI pipelines, NLP systems, EV simulations, and FastAPI-backed services. I like problems that *actually* require thinking.
+I'm pursuing my B.Tech in Computer Science and Engineering at **BML Munjal University**, specializing in Data Science and Artificial Intelligence (`2023–2027`).
 
-- 🎓 B.Tech CSE · BML Munjal University `2023 → 2027`
-- 💼 Backend Dev Intern · **Swecha Telangana**
-- 🤗 Fine-tuned `Phi-2` on MedQuAD via QLoRA · [Praveen6090](https://huggingface.co/Praveen6090)
-- 🏆 **1st Place** — Ad Mad Contest, BMU · Hack BMU 6.0 participant
-- 📬 `praveenchowdary.simhadri.23cse@bmu.edu.in`
+I spend most of my time working on backend development and exploring different areas of AI and software engineering. I've built projects involving APIs, databases, NLP, and multi-agent workflows, and have also worked with Java and Android development.
 
-<br clear="right"/>
+Outside academics, I practice DSA, explore new tools, and focus on building projects that I can genuinely explain and stand behind.
 
 ---
 
-## 🕸️ My Projects
+### Experience
 
+**Backend Development Intern — Swecha Telangana** · `June – July 2025`
+
+- Developed RESTful APIs using FastAPI for the Swecha Corpus backend, supporting communication between frontend and backend services.
+- Implemented request handling, data validation, and structured error management to keep data processing consistent.
+- Built an OTP-based login flow inside the Streamlit admin dashboard connected to the FastAPI backend.
+
+`Python` · `FastAPI` · `REST APIs` · `Streamlit` · `OTP Auth`
+
+---
+
+### Projects
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧴 Safe AI: Ingredient Risk Predictor
-OCR scans product labels and classifies each ingredient as `safe` / `caution` / `harmful` — with AI-generated health explanations.
-
-**Stack:** `Tesseract` `Sentence Transformers` `Gemini API`
-
-[![Repo](https://img.shields.io/badge/→_View_Repo-cc0000?style=flat-square&logo=github&logoColor=white)](https://github.com/praveen4398/cosmetic_ingredient)
-
-</td>
-<td width="50%" valign="top">
-
-### 🩺 Medical Report Analyzer
-GenAI pipeline for lab report analysis — PDF/OCR ingestion, 50+ parameter rule engine, fine-tuned Phi-2 (QLoRA on MedQuAD), FAISS vector search, Streamlit frontend + SQLite persistence.
-
-**Stack:** `QLoRA` `FAISS` `Streamlit` `SQLite`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📡 Reddit Sentiment Crawler
-NLP pipeline pulling and processing **100K+ Reddit posts** for trend and sentiment analysis, stored in MongoDB.
-
-**Stack:** `NLP` `Reddit API` `MongoDB`
-
-[![Repo](https://img.shields.io/badge/→_View_Repo-cc0000?style=flat-square&logo=github&logoColor=white)](https://github.com/praveen4398/Reddit_API)
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ BEV Simulation Dataset
-**10,000 parallel** MATLAB/Simulink EV trip simulations using `parsim` to generate an ML training dataset.
-
-**Stack:** `MATLAB` `Simulink` `parsim`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛠️ Corpus Admin Dashboard
-Streamlit admin panel with OTP-based login and FastAPI backend — built during internship at Swecha Telangana.
-
-**Stack:** `FastAPI` `Streamlit`
-
-[![Repo](https://img.shields.io/badge/→_View_Repo-cc0000?style=flat-square&logo=github&logoColor=white)](https://github.com/praveen4398/Corpus-admin)
-
-</td>
-<td width="50%" valign="top">
-
-### 📱 VEDUKA Android App
-Android app with animated splash screen and swipeable onboarding — clean UI, smooth UX.
-
-**Stack:** `Java` `XML` `Android Studio`
-
-[![Repo](https://img.shields.io/badge/→_View_Repo-cc0000?style=flat-square&logo=github&logoColor=white)](https://github.com/praveen4398/Veduka)
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>01 · StockShield</strong><br />
+      <sub>Multi-Agent Stock Analysis Platform</sub><br /><br />
+      A multi-agent web app for analysing Indian NSE stocks using market indicators, news sentiment, risk scoring, and price forecasting on a shared Blackboard state.<br /><br />
+      <code>Python</code> <code>FastAPI</code> <code>Google ADK</code> <code>CrewAI</code> <code>SQLite</code><br /><br />
+      <a href="https://stockshield-ucs1.onrender.com/#home">Live Demo ↗</a> · <a href="https://github.com/praveen4398/StockShield3">GitHub ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>02 · MedChat GenAI</strong><br />
+      <sub>Medical Report Analyzer</sub><br /><br />
+      Reads medical lab report PDFs and images via OCR, checks parameter ranges, and pairs FAISS semantic search with a fine-tuned Phi-2 model.<br /><br />
+      <code>Python</code> <code>OCR</code> <code>Phi-2 (QLoRA)</code> <code>FAISS</code> <code>Streamlit</code><br /><br />
+      <a href="https://github.com/praveen4398/MedChat_GenAI">GitHub ↗</a> · <a href="https://huggingface.co/Praveen6090">Model ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>03 · Reddit Sentiment Crawler</strong><br />
+      <sub>Reddit API · Data Pipeline</sub><br /><br />
+      A Python data pipeline that collects and processes <strong>100K+ Reddit posts</strong> via the Reddit API for trend and sentiment analysis stored in MongoDB.<br /><br />
+      <code>Python</code> <code>Reddit API</code> <code>MongoDB</code> <code>NLP</code><br /><br />
+      <a href="https://praveen4398.github.io/#projects">Watch Demo on Portfolio ↗</a> · <a href="https://github.com/praveen4398/Reddit_API">GitHub ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>04 · VEDUKA</strong><br />
+      <sub>Android Event Booking App</sub><br /><br />
+      A Java Android app for event planning and booking with separate flows for users browsing planners and organizers managing bookings.<br /><br />
+      <code>Java</code> <code>Android</code> <code>XML UI</code><br /><br />
+      <a href="https://praveen4398.github.io/#projects">Screenshots on Portfolio ↗</a> · <a href="https://github.com/praveen4398/Veduka">GitHub ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <strong>05 · Safe AI</strong> — <sub>Cosmetic Ingredient Classifier</sub><br />
+      An OCR-based label reader that extracts ingredient text from cosmetic product photos and groups entries into safe, caution, or harmful categories.<br />
+      <code>Python</code> <code>OCR</code> <code>NLP</code> <code>Classification</code> · <a href="https://praveen4398.github.io/#projects">Watch Demo on Portfolio ↗</a> · <a href="https://github.com/praveen4398/cosmetic_ingredient">GitHub ↗</a>
+    </td>
+  </tr>
 </table>
 
 ---
 
-## 🦾 Languages Known
+### Skills
 
-```yaml
-
-Languages:    Python · C++ · Java · JavaScript
-
-AI / ML:      HuggingFace Transformers · QLoRA · FAISS
-              Scikit-learn · LightGBM · Pandas · NumPy
-              Gemini API · Sentence Transformers · Tesseract
-
-Backend:      FastAPI · Node.js · REST APIs
-
-Databases:    MongoDB · MySQL · SQLite
-
-Frontend:     Streamlit · Android (Java / XML)
-
-Tools:        Git · MATLAB/Simulink · Android Studio
-```
+| Category | Technologies |
+| :--- | :--- |
+| **Programming** | `Java` · `Python` · `SQL` · `JavaScript` |
+| **Backend** | `FastAPI` · `REST APIs` · `JSON` |
+| **Databases** | `MySQL` · `MongoDB` · `SQLite` |
+| **AI & ML** | `NLP` · `FAISS` · `CrewAI` · `Google ADK` · `OCR` |
+| **Tools** | `Git` · `GitHub` · `Docker` · `VS Code` |
 
 ---
 
-## 📊 My Stats
+### Problem Solving
 
 <div align="center">
-
-
-<br/><br/>
-
-[![LeetCode Stats](https://leetcard.jacoblin.cool/WeZwNuGTwW?theme=dark&font=Karma&ext=contest)](https://leetcode.com/u/WeZwNuGTwW/)
-
-<br/>
-
-<!-- [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=praveen4398&theme=redical&hide_border=true&bg_color=0d0d0d&color=cc0000&line=cc0000&point=ffffff)](https://github.com/praveen4398) -->
-
+  <a href="https://leetcode.com/u/WeZwNuGTwW/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/WeZwNuGTwW?theme=dark&font=Inter&border=0&radius=10" />
+      <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/WeZwNuGTwW?theme=light&font=Inter&border=0&radius=10" />
+      <img src="https://leetcard.jacoblin.cool/WeZwNuGTwW?theme=dark&font=Inter&border=0&radius=10" alt="LeetCode Stats — WeZwNuGTwW" />
+    </picture>
+  </a>
 </div>
 
-<!-- </div>
-
-🏆 GitHub Trophies
-
-<div align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=praveen4398&theme=algolia&no-frame=true&row=1&column=6)
-
-</div> -->
-
 ---
 
-## 🕷️ More About Me
+### Recognition
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/praveen-chowdary-simhadri-2005b4293/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/praveen4398)
-[![LeetCode](https://img.shields.io/badge/LeetCode-CC0000?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/WeZwNuGTwW/)
-[![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/Praveen6090)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=praveen4398&color=cc0000&style=for-the-badge&label=Profile+Viewed)
-
+- **1st Place — Ad Mad Contest**, Start-up & Entrepreneurship Club, BML Munjal University
+- **Data Analytics Job Simulation**, Deloitte (Forage)
+- **Hackathon Participant**, Hack BMU 6.0
 
 ---
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:cc0000,100:0a0a0a&height=120&section=footer&animation=fadeIn" />
-
-*🕷️ Not all heroes wear capes. Some build intelligent systems.*
-
-
-
+  <sub>Praveen Chowdary Simhadri · Class of 2027 · <a href="https://praveen4398.github.io/">praveen4398.github.io</a> · <a href="https://www.linkedin.com/in/praveen-chowdary-simhadri-2005b4293/">LinkedIn</a> · <a href="mailto:praveenchowdary.simhadri.23cse@bmu.edu.in">Email</a></sub>
 </div>

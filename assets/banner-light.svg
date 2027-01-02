@@ -1,0 +1,45 @@
+<svg width="1000" height="230" viewBox="0 0 1000 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="sageGlow" cx="84%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#C4512D" stop-opacity="0.1"/>
+      <stop offset="65%" stop-color="#245742" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F6F3EC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Botanical Canvas -->
+  <rect width="1000" height="230" rx="12" fill="#F6F3EC"/>
+  <rect x="0.75" y="0.75" width="998.5" height="228.5" rx="11.25" stroke="#D6D1C3" stroke-width="1.5"/>
+  <rect width="1000" height="230" rx="12" fill="url(#sageGlow)"/>
+
+  <!-- Subtle Right Architectural Grid Accent -->
+  <g stroke="#D6D1C3" stroke-opacity="0.8" stroke-width="1">
+    <line x1="780" y1="0" x2="780" y2="230"/>
+    <line x1="890" y1="0" x2="890" y2="230"/>
+    <line x1="780" y1="76" x2="1000" y2="76"/>
+    <line x1="780" y1="153" x2="1000" y2="153"/>
+  </g>
+  <rect x="822" y="100" width="126" height="30" rx="6" fill="#FFFDF8" stroke="#C4512D" stroke-opacity="0.65" stroke-width="1"/>
+  <circle cx="840" cy="115" r="3.5" fill="#C4512D"/>
+  <text x="852" y="119.5" fill="#163026" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.04em">Open to Work</text>
+
+  <!-- Left Content -->
+  <rect x="52" y="50" width="32" height="3" rx="1.5" fill="#C4512D"/>
+  <text x="96" y="55" fill="#496055" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="11.5" letter-spacing="0.1em">B.TECH CSE  ·  DATA SCIENCE &amp; AI  ·  CLASS OF 2027</text>
+
+  <text x="52" y="114" fill="#163026" font-family="-apple-system, BlinkMacSystemFont, 'Manrope', 'Inter', 'Segoe UI', sans-serif" font-size="42" font-weight="700" letter-spacing="-0.03em">Praveen Chowdary <tspan fill="#C4512D">Simhadri</tspan></text>
+
+  <text x="52" y="152" fill="#496055" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="400">I work on backend applications, APIs, and AI projects.</text>
+
+  <!-- Subtle Focus Chips -->
+  <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, monospace" font-size="11" fill="#496055">
+    <rect x="52" y="174" width="144" height="24" rx="5" fill="#FFFDF8" stroke="#D6D1C3"/>
+    <text x="64" y="190">Backend Engineering</text>
+
+    <rect x="206" y="174" width="124" height="24" rx="5" fill="#FFFDF8" stroke="#D6D1C3"/>
+    <text x="218" y="190">Python &amp; FastAPI</text>
+
+    <rect x="340" y="174" width="152" height="24" rx="5" fill="#FFFDF8" stroke="#D6D1C3"/>
+    <text x="352" y="190">AI &amp; Machine Learning</text>
+  </g>
+</svg>
